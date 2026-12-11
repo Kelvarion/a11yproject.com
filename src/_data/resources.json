@@ -535,6 +535,13 @@
 			]
 		},
 		{
+			"title": "Client Audit",
+			"description": "Client Audit checks the page you are on for common accessibility and SEO issues, marks each one on a screenshot with a plain-language explanation and exports a PDF report. Checks run in the browser and are free.",
+			"additional": "Kelvarion",
+			"url": "https://kelvarionworks.com/client-audit/",
+			"browsers": ["Chrome", "Firefox"]
+		},
+		{
 			"title": "Color Blind & Low Vision Simulator",
 			"description": "This vision simulator allows users to observe how people with colorblindness or low vision may perceive web-based content.",
 			"additional": "Homer Gaines",
